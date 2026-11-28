@@ -18,7 +18,7 @@ I love untangling complex equations and applying math-driven logic to problem-so
 
 ### 💬 Ask Me About
 
-C++ · DSA · OOPS · React · Express
+PYTHON · DSA · OOPS · React · Express
 
 ### 📫 Connect With Me
 
