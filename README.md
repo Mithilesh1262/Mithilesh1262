@@ -8,7 +8,7 @@
 
 ### 🔢 What I'm Learning
 
-- Mastering DSA & C++ — combining logical reasoning with mathematical depth to craft optimal solutions.
+- Mastering DSA & PYTHON — combining logical reasoning with mathematical depth to craft optimal solutions.
 - Exploring OOP concepts and their ability to model real-world interactions.
 - Building full-stack projects using modern technologies like MERN and Next.js.
 
