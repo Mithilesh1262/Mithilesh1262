@@ -1,33 +1,44 @@
-# <p align="center">Hey there, I'm Mithilesh Yadav! 👋</p>
+# Hi, I'm Mithilesh Yadav 👋
 
-<p align="center">
-  🚀 IT Enthusiast | Problem Solver | Curious About Modern Web Technologies
-</p>
+**Aspiring Data Analyst | B.Tech CSE Student | Beginner documenting the journey**
 
----
+I'm starting my data analytics journey from the fundamentals. My goal is to learn how to clean, explore, analyze, and communicate data through practical projects—not just collect certificates.
 
-### 🔢 What I'm Learning
+## 📚 My Learning Roadmap
 
-- Mastering DSA & PYTHON — combining logical reasoning with mathematical depth to craft optimal solutions.
-- Exploring OOP concepts and their ability to model real-world interactions.
-- Building full-stack projects using modern technologies like MERN and Next.js.
+- **Excel:** spreadsheets, formulas, sorting, filtering, cleaning, and pivot tables
+- **SQL:** querying, filtering, joins, grouping, and working with relational data
+- **Power BI:** data modeling, DAX fundamentals, and dashboards
+- **Python:** pandas, NumPy, data cleaning, and exploratory data analysis
+- **Statistics:** descriptive statistics and the foundations of data-driven decisions
 
-### 💡 What I Love
+*I am a beginner. I will add tools, skills, and projects here as I actually learn and use them.*
 
-I love untangling complex equations and applying math-driven logic to problem-solving.
+## 🎯 Current Focus
 
-### 💬 Ask Me About
+- Building strong fundamentals one step at a time
+- Practising with small, real datasets
+- Writing down what I learn and what I need to improve
+- Turning each completed topic into a practical exercise or project
 
-PYTHON · DSA · OOPS · React · Express
+## 🧰 Tools & Technologies
 
-### 📫 Connect With Me
+**Currently starting with:** Excel · Python
 
-- Email: mithilesh.ya01@gmail.com
+**Planned learning path:** SQL · Power BI · Statistics
+
+## 🚀 Projects
+
+I will add data-cleaning exercises, SQL analysis, dashboards, and Python analysis projects here as I complete them. I also maintain earlier software-development work while exploring data analytics.
+
+## 📈 My Learning Philosophy
+
+Small, consistent practice. Honest progress. Real projects. No pretending to know what I haven't learned yet.
+
+## 🔗 Connect
+
 - [GitHub](https://github.com/Mithilesh1262)
 - [LeetCode](https://leetcode.com/u/MITHILESH1262/)
 
 ---
-
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i>
-</p>
+*Learning data analytics in public, one concept and one project at a time.*
